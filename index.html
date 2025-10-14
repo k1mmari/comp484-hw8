@@ -14,36 +14,51 @@
 <body>
   <!-- // Intro -->
   <header class="site-header">
-    <img src="./images/photo.JPG" alt="Mariia Kim" width="170" height="200" />
-    <h1 class="site-title">Mariia Kim</h1>
-    <h2 class="site-subtitle">UI/UX Designer</h2>
-    <p class="intro">
-      I’m a UI/UX Designer passionate about creating intuitive, visually engaging digital experiences. 
-      I specialize in turning complex ideas into clear, user-friendly interfaces through thoughtful design systems, 
-      interaction flow, and attention to detail. My work blends creativity and functionality, with a strong focus on 
-      accessibility, responsiveness, and cohesive visual identity.
-    </p>
+    <div class="content-wrap">
+      <div class="column-wrap">
+        <div class="column-narrow">
+          <img class="profile-img" src="./images/photo.JPG" alt="Mariia Kim" />
+      </div>
+        <div class="column-wide">
+          <h1 class="site-title">Mariia Kim</h1>
+          <h2 class="site-subtitle">UI/UX Designer</h2>
+          <p class="intro">
+            I’m a UI/UX Designer passionate about creating intuitive, visually engaging digital experiences. 
+            I specialize in turning complex ideas into clear, user-friendly interfaces through thoughtful design systems, 
+            interaction flow, and attention to detail. My work blends creativity and functionality, with a strong focus on 
+            accessibility, responsiveness, and cohesive visual identity.
+          </p>
+        </div>
+      </div>
   </header>
 
   <main>
     <!-- // Work Experience -->
     <section class="section work">
-      <h2>Work Experience</h2>
+      <div class="content-wrap">
+        <h2>Work Experience</h2>
 
-      <article class="job">
-        <h3>QA Engineer</h3>
-        <p class="job-meta">Mango Books · 08.10.2023 – 09.12.2023</p>
-        <p>
-          Conducted quality assurance testing on tax software and client filings to
-          ensure accuracy, compliance, and system reliability. Collaborated with developers
-          and tax specialists to identify, document, and resolve calculation and data validation
-          issues.
-        </p>
-      </article>
+        <div class="job">
+          <div class="column-wrap">
+          <div class="column-narrow">
+            <h3>QA Engineer</h3>
+            <p class="job-meta">Mango Books · 08.10.2023 – 09.12.2023</p>
+          </div>
+          <div class="column-wide"></div>
+            <ul>
+              <li>Conducted quality assurance testing on tax software and client filings to ensure accuracy, compliance, and system reliability.</li>
+              <li>Collaborated with developers and tax specialists to identify, document, and resolve calculation and data validation issues.</li>
+              <li>Improved testing efficiency by creating standardized test cases and automating regression checks for recurring errors.</li>
+            </ul>
+          </div>
+        </div>
+        </article>
+      </div>
     </section>
 
     <!-- // Education -->
     <section class="section education">
+      <div class="content-wrap">
       <h2>Education</h2>
       <article class="school">
         <h3>CSUN, 2023–2025</h3>
@@ -55,17 +70,22 @@
           hierarchy.
         </p>
       </article>
+      </div>
     </section>
   </main>
 
   <!-- // Footer & contact info -->
   <footer class="site-footer">
-    <h2>Let's Keep in Touch!</h2>
-    <div class="links">
-      <a href="mailto:kwuffle133@gmail.com">kwuffle133@gmail.com</a>
-      <a href="https://github.com/k1mmari" target="_blank" rel="noopener">my repo</a>
-    </div>
-    <p>Copyright 2025 by Mariia Kim</p>
-  </footer>
-</body>
+    <div class="content-wrap">
+      <h2>Let's Keep in Touch!</h2>
+      <div class="contact-info">
+        <a href="mailto:kwuffle133@gmail.com">kwuffle133@gmail.com</a>
+        <a href="https://github.com/k1mmari" target="_blank" rel="noopener">my repo</a>
+      </div>
+
+      <p>Copyright 2025 by Mariia Kim</p>
+      </div>
+
+    </footer>
+  </body>
 </html>
