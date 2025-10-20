@@ -37,6 +37,58 @@ body{
   line-height: 1.6;
 }
 
+html { scroll-behavior: smooth; }
+
+/* Fixed top nav */
+.top-nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 9999;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+/* Layout inside nav */
+.top-nav .nav-wrap {
+  max-width: 1100px;  /* match your .content-wrap width if you set one */
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+}
+
+.top-nav .brand {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  color: #111;
+}
+
+.top-nav .nav-links {
+  display: flex;
+  gap: 16px;
+  margin-left: auto;
+}
+
+.top-nav .nav-links a {
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  color: #222;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.top-nav .nav-links a:hover,
+.top-nav .nav-links a:focus {
+  background: rgba(0,0,0,0.06);
+  outline: none;
+}
+
 .content-wrap {
   max-width: 950px;
   margin: 0 auto;
@@ -138,10 +190,35 @@ footer a{
 }
 footer a:hover{ text-decoration: underline; }
 
-.contact-info a {
-  padding: 10px;
-  display: inline-block;
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+  justify-self: center;
+  align-items: center;
 }
+
+.contact-info a {
+  color: #222;
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease;
+}
+
+.contact-info a:hover {
+  color: #3A5FCF; /* matches your blue accent */
+}
+
+.contact-info i {
+  font-size: 1.1rem;
+}
+
 
 /* Work Experience
 ------------------------------------*/
@@ -170,7 +247,15 @@ section.education{
   max-width: 920px;
   margin: var(--space-4) auto;
   padding: var(--space-3) var(--space-2);
-  background: #fbfdff;
+  background: 
+    linear-gradient(
+      rgba(247, 248, 252, 0.85),
+      rgba(255, 255, 255, 0.95)
+    ),
+    url("../images/books.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   border: 1px solid #e9eef6;
   border-radius: var(--radius);
 }

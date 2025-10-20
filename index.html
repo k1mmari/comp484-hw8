@@ -8,11 +8,25 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
 
     <link rel="stylesheet" href="./css/styles.css">
 </head>
+
 <body>
-  <!-- // Intro -->
+  <nav class="top-nav" aria-label="Primary">
+    <div class="nav-wrap">
+      <a class="brand" href="#top">MK</a>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a href="./resume.pdf" download>Download PDF</a>
+      </div>
+    </div>
+  </nav>
+
   <header class="site-header">
     <div class="content-wrap">
       <div class="column-wrap">
@@ -34,7 +48,7 @@
 
   <main>
     <!-- // Work Experience -->
-    <section class="section work">
+    <section id="work" class="section work">
       <div class="content-wrap">
         <h2>Work Experience</h2>
 
@@ -44,7 +58,7 @@
             <h3>QA Engineer</h3>
             <p class="job-meta">Mango Books · 08.10.2023 – 09.12.2023</p>
           </div>
-          <div class="column-wide"></div>
+          <div class="column-wide">
             <ul>
               <li>Conducted quality assurance testing on tax software and client filings to ensure accuracy, compliance, and system reliability.</li>
               <li>Collaborated with developers and tax specialists to identify, document, and resolve calculation and data validation issues.</li>
@@ -52,12 +66,11 @@
             </ul>
           </div>
         </div>
-        </article>
       </div>
     </section>
 
     <!-- // Education -->
-    <section class="section education">
+    <section id="education" class="section education">
       <div class="content-wrap">
       <h2>Education</h2>
       <article class="school">
@@ -75,16 +88,21 @@
   </main>
 
   <!-- // Footer & contact info -->
-  <footer class="site-footer">
+  <footer id="contact" class="site-footer">
     <div class="content-wrap">
       <h2>Let's Keep in Touch!</h2>
       <div class="contact-info">
-        <a href="mailto:kwuffle133@gmail.com">kwuffle133@gmail.com</a>
-        <a href="https://github.com/k1mmari" target="_blank" rel="noopener">my repo</a>
-      </div>
+  <a href="mailto:kwuffle133@gmail.com" target="_blank" rel="noopener">
+    <i class="fa-solid fa-envelope"></i> kwuffle133@gmail.com
+  </a>
+  <a href="https://github.com/k1mmari" target="_blank" rel="noopener">
+    <i class="fa-brands fa-github"></i> my repo
+  </a>
+  <a href="https://www.linkedin.com/in/mariia-kim" target="_blank" rel="noopener">
+    <i class="fa-brands fa-linkedin"></i> LinkedIn
+  </a>
+</div>
 
-      <p>Copyright 2025 by Mariia Kim</p>
-      </div>
 
     </footer>
   </body>
